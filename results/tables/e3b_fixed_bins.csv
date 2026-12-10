@@ -1,0 +1,9 @@
+output,case,"correct %, upstream bins","correct %, shared bin edges"
+Isotonic,noshift_2007,90.0,92.5
+Isotonic,noshift_paper,100.0,100.0
+Isotonic,shift,100.0,100.0
+Isotonic,shift_benign,100.0,100.0
+Uncalibrate,noshift_2007,95.0,97.5
+Uncalibrate,noshift_paper,100.0,100.0
+Uncalibrate,shift,85.0,100.0
+Uncalibrate,shift_benign,90.0,100.0

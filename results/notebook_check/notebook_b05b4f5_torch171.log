@@ -1,0 +1,86 @@
+
+===== cell 1 (t=0s)
+
+===== cell 3 (t=9s)
+epoch:0/10 |Loss: 0.013858599588274956
+epoch:1/10 |Loss: 0.01336580328643322
+epoch:2/10 |Loss: 0.012987141497433186
+epoch:3/10 |Loss: 0.012550901621580124
+epoch:4/10 |Loss: 0.012118658050894737
+epoch:5/10 |Loss: 0.011814638040959835
+epoch:6/10 |Loss: 0.01129545085132122
+epoch:7/10 |Loss: 0.010719520039856434
+epoch:8/10 |Loss: 0.009909389540553093
+epoch:9/10 |Loss: 0.008851894177496433
+max AD score 0.14355692
+thres: 0.11105265
+
+===== cell 4 (t=59s)
+Original Performance @2007
+roc_auc: 0.947033897
+Before Adaptation @2011:
+roc_auc: 0.8057978243580308
+
+===== cell 7 (t=105s)
+NOTICE: Initialize OWAD Calibrator Under **Isotonic** Method!
+NOTICE: uncalibrated Probs is **MALICIOUS** confidence
+NOTICE: Initilize OWAD Shift Handler Under **Tab** Mode!
+Shift! P-value is 0.000999000999000999
+Visualize Shift:
+
+===== cell 9 (t=115s)
+step:0 |Loss:16.0000 |Accuracy_Loss:1.0000 |Overhead_Loss:1.0000 |Determinism_Loss:1.0000 |M_c num: 50145 |M_t num: 50101
+step:10 |Loss:15.3406 |Accuracy_Loss:0.8881 |Overhead_Loss:0.9887 |Determinism_Loss:1.0131 |M_c num: 49601 |M_t num: 49541
+step:20 |Loss:14.7858 |Accuracy_Loss:0.7965 |Overhead_Loss:0.9782 |Determinism_Loss:1.0210 |M_c num: 49194 |M_t num: 48836
+step:30 |Loss:14.2845 |Accuracy_Loss:0.7151 |Overhead_Loss:0.9683 |Determinism_Loss:1.0254 |M_c num: 48815 |M_t num: 48026
+step:40 |Loss:13.8204 |Accuracy_Loss:0.6404 |Overhead_Loss:0.9592 |Determinism_Loss:1.0264 |M_c num: 48501 |M_t num: 47039
+step:49 |Loss:13.4294 |Accuracy_Loss:0.5782 |Overhead_Loss:0.9513 |Determinism_Loss:1.0253 |M_c num: 48327 |M_t num: 46074
+** Cliping <remain_X_t> ...
+NOTICE: simulating labelling...
+Filter 0 anomalies in remain_X_tre
+Remain X_c.shape (51722, 497) X_t.shape (20000, 497)
+Adapter: Begin Processing ... 
+ Estimating Params Weight:0/7173
+ Estimating Params Weight:2000/7173
+ Estimating Params Weight:4000/7173
+ Estimating Params Weight:6000/7173
+epoch:0 ,step:0 |Distrib_Loss:0.0093 rmse_vec:0.0961
+epoch:0 ,step:50 |Distrib_Loss:0.0093 rmse_vec:0.0959
+epoch:1 ,step:0 |Distrib_Loss:0.0092 rmse_vec:0.0958
+epoch:1 ,step:50 |Distrib_Loss:0.0091 rmse_vec:0.0956
+epoch:2 ,step:0 |Distrib_Loss:0.0091 rmse_vec:0.0956
+epoch:2 ,step:50 |Distrib_Loss:0.0092 rmse_vec:0.0954
+epoch:3 ,step:0 |Distrib_Loss:0.0091 rmse_vec:0.0953
+epoch:3 ,step:50 |Distrib_Loss:0.0092 rmse_vec:0.0951
+epoch:4 ,step:0 |Distrib_Loss:0.0091 rmse_vec:0.0951
+epoch:4 ,step:50 |Distrib_Loss:0.0091 rmse_vec:0.0949
+epoch:5 ,step:0 |Distrib_Loss:0.0090 rmse_vec:0.0948
+epoch:5 ,step:50 |Distrib_Loss:0.0090 rmse_vec:0.0946
+epoch:6 ,step:0 |Distrib_Loss:0.0089 rmse_vec:0.0946
+epoch:6 ,step:50 |Distrib_Loss:0.0090 rmse_vec:0.0944
+epoch:7 ,step:0 |Distrib_Loss:0.0089 rmse_vec:0.0943
+epoch:7 ,step:50 |Distrib_Loss:0.0089 rmse_vec:0.0941
+epoch:8 ,step:0 |Distrib_Loss:0.0089 rmse_vec:0.0941
+epoch:8 ,step:50 |Distrib_Loss:0.0089 rmse_vec:0.0939
+epoch:9 ,step:0 |Distrib_Loss:0.0088 rmse_vec:0.0938
+epoch:9 ,step:50 |Distrib_Loss:0.0088 rmse_vec:0.0937
+After OWAD Adaptation @2011:
+roc_auc: 0.8137387792019298
+
+===== cell 12 (t=413s)
+epoch:0/10 |Loss: 0.01343240775167942
+epoch:1/10 |Loss: 0.013001764193177223
+epoch:2/10 |Loss: 0.012375155463814735
+epoch:3/10 |Loss: 0.011827360838651657
+epoch:4/10 |Loss: 0.011216709390282631
+epoch:5/10 |Loss: 0.010509544983506203
+epoch:6/10 |Loss: 0.009246575646102428
+epoch:7/10 |Loss: 0.007973083294928074
+epoch:8/10 |Loss: 0.007278721313923597
+epoch:9/10 |Loss: 0.007272242568433285
+max AD score 0.1493442
+thres: 0.11986144
+After Retraining:
+roc_auc: 0.844860749156501
+
+===== done in 497s

@@ -1,0 +1,13 @@
+case,n_t,Isotonic,Uncalibrate
+noshift_2007,1000,0.7333333333333333,1.0
+noshift_2007,10000,1.0,1.0
+noshift_2007,50000,1.0,1.0
+noshift_paper,1000,1.0,1.0
+noshift_paper,10000,1.0,1.0
+noshift_paper,50000,1.0,1.0
+shift,1000,1.0,0.8666666666666667
+shift,10000,1.0,0.8666666666666667
+shift,50000,1.0,1.0
+shift_benign,1000,1.0,0.8
+shift_benign,10000,1.0,1.0
+shift_benign,50000,1.0,0.8666666666666667

@@ -1,0 +1,86 @@
+Output saved in demo/NIDS_KitNET_Kyoto.ipynb at upstream commit b05b4f5 (text outputs only; warning lines removed).
+Execution counts as saved: cell 1: 1, cell 3: 2, cell 4: 3, cell 7: 4, cell 9: 5, cell 12: 7
+
+===== cell 1
+
+===== cell 3
+epoch:0/10 |Loss: 0.013858606107532978
+epoch:1/10 |Loss: 0.0133657893165946
+epoch:2/10 |Loss: 0.0129871079698205
+epoch:3/10 |Loss: 0.012550868093967438
+epoch:4/10 |Loss: 0.01211856584995985
+epoch:5/10 |Loss: 0.011814645491540432
+epoch:6/10 |Loss: 0.011295180767774582
+epoch:7/10 |Loss: 0.010719403624534607
+epoch:8/10 |Loss: 0.009908968582749367
+epoch:9/10 |Loss: 0.008849688805639744
+max AD score 0.14363609
+thres: 0.111118615
+
+===== cell 4
+Original Performance @2007
+roc_auc: 0.9472406146666666
+Before Adaptation @2011:
+roc_auc: 0.80741201806346
+
+===== cell 7
+NOTICE: Initialize OWAD Calibrator Under **Isotonic** Method!
+NOTICE: uncalibrated Probs is **MALICIOUS** confidence
+NOTICE: Initilize OWAD Shift Handler Under **Tab** Mode!
+Shift! P-value is 0.000999000999000999
+Visualize Shift:
+
+===== cell 9
+step:0 |Loss:16.0000 |Accuracy_Loss:1.0000 |Overhead_Loss:1.0000 |Determinism_Loss:1.0000 |M_c num: 50203 |M_t num: 51218
+step:10 |Loss:15.3119 |Accuracy_Loss:0.8835 |Overhead_Loss:0.9881 |Determinism_Loss:1.0132 |M_c num: 49763 |M_t num: 50628
+step:20 |Loss:14.7370 |Accuracy_Loss:0.7890 |Overhead_Loss:0.9771 |Determinism_Loss:1.0213 |M_c num: 49423 |M_t num: 49876
+step:30 |Loss:14.2395 |Accuracy_Loss:0.7093 |Overhead_Loss:0.9667 |Determinism_Loss:1.0256 |M_c num: 48957 |M_t num: 49056
+step:40 |Loss:13.7775 |Accuracy_Loss:0.6365 |Overhead_Loss:0.9568 |Determinism_Loss:1.0270 |M_c num: 48491 |M_t num: 48061
+step:49 |Loss:13.3839 |Accuracy_Loss:0.5746 |Overhead_Loss:0.9486 |Determinism_Loss:1.0255 |M_c num: 48116 |M_t num: 47122
+** Cliping <remain_X_t> ...
+NOTICE: simulating labelling...
+Filter 0 anomalies in remain_X_tre
+Remain X_c.shape (51908, 497) X_t.shape (20000, 497)
+Adapter: Begin Processing ... 
+ Estimating Params Weight:0/7191
+ Estimating Params Weight:2000/7191
+ Estimating Params Weight:4000/7191
+ Estimating Params Weight:6000/7191
+epoch:0 ,step:0 |Distrib_Loss:0.0093 rmse_vec:0.0966
+epoch:0 ,step:50 |Distrib_Loss:0.0093 rmse_vec:0.0964
+epoch:1 ,step:0 |Distrib_Loss:0.0094 rmse_vec:0.0963
+epoch:1 ,step:50 |Distrib_Loss:0.0093 rmse_vec:0.0962
+epoch:2 ,step:0 |Distrib_Loss:0.0093 rmse_vec:0.0961
+epoch:2 ,step:50 |Distrib_Loss:0.0093 rmse_vec:0.0959
+epoch:3 ,step:0 |Distrib_Loss:0.0093 rmse_vec:0.0958
+epoch:3 ,step:50 |Distrib_Loss:0.0093 rmse_vec:0.0957
+epoch:4 ,step:0 |Distrib_Loss:0.0092 rmse_vec:0.0956
+epoch:4 ,step:50 |Distrib_Loss:0.0092 rmse_vec:0.0954
+epoch:5 ,step:0 |Distrib_Loss:0.0092 rmse_vec:0.0954
+epoch:5 ,step:50 |Distrib_Loss:0.0091 rmse_vec:0.0952
+epoch:6 ,step:0 |Distrib_Loss:0.0091 rmse_vec:0.0951
+epoch:6 ,step:50 |Distrib_Loss:0.0091 rmse_vec:0.0950
+epoch:7 ,step:0 |Distrib_Loss:0.0090 rmse_vec:0.0949
+epoch:7 ,step:50 |Distrib_Loss:0.0090 rmse_vec:0.0948
+epoch:8 ,step:0 |Distrib_Loss:0.0090 rmse_vec:0.0947
+epoch:8 ,step:50 |Distrib_Loss:0.0091 rmse_vec:0.0945
+epoch:9 ,step:0 |Distrib_Loss:0.0090 rmse_vec:0.0945
+epoch:9 ,step:50 |Distrib_Loss:0.0090 rmse_vec:0.0943
+After OWAD Adaptation @2011:
+roc_auc: 0.8131458446214741
+
+===== cell 12
+epoch:0/10 |Loss: 0.013597141019999981
+epoch:1/10 |Loss: 0.01309702917933464
+epoch:2/10 |Loss: 0.012689960189163685
+epoch:3/10 |Loss: 0.012229361571371555
+epoch:4/10 |Loss: 0.01170630007982254
+epoch:5/10 |Loss: 0.011155029758810997
+epoch:6/10 |Loss: 0.01038495171815157
+epoch:7/10 |Loss: 0.009331566281616688
+epoch:8/10 |Loss: 0.00819298904389143
+epoch:9/10 |Loss: 0.007417064160108566
+max AD score 0.14777082
+thres: 0.11793978
+After Retraining:
+roc_auc: 0.7896543349807552

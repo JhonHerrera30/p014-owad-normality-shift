@@ -1,0 +1,10 @@
+evaluated on,method,mean AUC,sd
+whole 2011 file (the notebook's evaluation),No update,0.8524216059613584,0.0319166852507511
+whole 2011 file (the notebook's evaluation),OWAD (as released),0.853015836977616,0.026085684097995908
+whole 2011 file (the notebook's evaluation),Retrain (notebook),0.8323287229981624,0.024837161840199202
+2011 rows neither method used,No update,0.8519038762589282,0.03193911489339708
+2011 rows neither method used,OWAD (as released),0.852522718986174,0.02608208789249145
+2011 rows neither method used,Retrain (notebook),0.8318872560196,0.024833158248023082
+2007 rows neither method used,No update,0.942318309275,0.020726354893470387
+2007 rows neither method used,OWAD (as released),0.9546863483071428,0.006033459910719274
+2007 rows neither method used,Retrain (notebook),0.9525485585833334,0.003794366001222666

@@ -1,0 +1,173 @@
+{
+  "seed": 0,
+  "budget": 0.1,
+  "reg_wgt": 0.1,
+  "data_term_grad_norm": 0.9758673906326294,
+  "relative_weight_change": 0.0011556282406672835,
+  "cases": [
+    {
+      "case": "released: init_thres = 1-1e5, p.clone()",
+      "init_thres": -99999.0,
+      "linked_copy": true,
+      "penalty_grad_norm": 0.10087189078330994,
+      "ratio_to_data_term": 0.10336638987064362,
+      "cos_with_p_minus_old": -0.1555107980966568,
+      "cos_with_p": 0.04012519121170044
+    },
+    {
+      "case": "typo fixed: init_thres = 1-1e-5, p.clone()",
+      "init_thres": 0.99999,
+      "linked_copy": true,
+      "penalty_grad_norm": 7.00879463693127e-05,
+      "ratio_to_data_term": 7.18211813364178e-05,
+      "cos_with_p_minus_old": 0.5026838779449463,
+      "cos_with_p": 0.010346016846597195
+    },
+    {
+      "case": "true anchor: init_thres = 1, p.clone()",
+      "init_thres": 1.0,
+      "linked_copy": true,
+      "penalty_grad_norm": 0.0,
+      "ratio_to_data_term": 0.0,
+      "cos_with_p_minus_old": 0.0,
+      "cos_with_p": 0.0
+    },
+    {
+      "case": "true anchor with detach: init_thres = 1, p.clone().detach()",
+      "init_thres": 1.0,
+      "linked_copy": false,
+      "penalty_grad_norm": 6.999475002288818,
+      "ratio_to_data_term": 7.172567844390869,
+      "cos_with_p_minus_old": 0.5026506781578064,
+      "cos_with_p": 0.010244080796837807
+    }
+  ],
+  "importance": {
+    "n_parameters": 629970,
+    "spearman_all_parameters": 0.9669101595703501,
+    "top1pct_overlap": 0.7377361485950151,
+    "mean_of_scaled_omega": {
+      "eq8": 0.00011766127136070281,
+      "released": 4.455629095900804e-05
+    },
+    "penalty_for_released_move": {
+      "eq8": 0.00013132784806657583,
+      "released": 0.0001140154927270487
+    },
+    "released_over_eq8_penalty": 0.8681745296644872,
+    "tensors": [
+      {
+        "tensor": "encoder.0.weight",
+        "size": 184884,
+        "upstream_mask": 0.7441511154174805,
+        "share_eq8": 0.07093003769766182,
+        "share_released": 0.06209086937916272
+      },
+      {
+        "tensor": "encoder.0.bias",
+        "size": 372,
+        "upstream_mask": 0.5021398067474365,
+        "share_eq8": 0.010852412373321848,
+        "share_released": 0.01057748608961878
+      },
+      {
+        "tensor": "encoder.2.weight",
+        "size": 92256,
+        "upstream_mask": 0.5805479288101196,
+        "share_eq8": 0.014320450249749624,
+        "share_released": 0.015282850057664969
+      },
+      {
+        "tensor": "encoder.2.bias",
+        "size": 248,
+        "upstream_mask": 0.8996173739433289,
+        "share_eq8": 0.005970852656085674,
+        "share_released": 0.02145759548617003
+      },
+      {
+        "tensor": "encoder.4.weight",
+        "size": 30752,
+        "upstream_mask": 0.7201660871505737,
+        "share_eq8": 0.027835972831757195,
+        "share_released": 0.0579818560366475
+      },
+      {
+        "tensor": "encoder.4.bias",
+        "size": 124,
+        "upstream_mask": 0.12268650531768799,
+        "share_eq8": 0.00628068554128448,
+        "share_released": 0.00042081908236759913
+      },
+      {
+        "tensor": "encoder.6.weight",
+        "size": 6076,
+        "upstream_mask": 0.5611023306846619,
+        "share_eq8": 0.05791223323624913,
+        "share_released": 0.07494052938222424
+      },
+      {
+        "tensor": "encoder.6.bias",
+        "size": 49,
+        "upstream_mask": 0.6912637948989868,
+        "share_eq8": 0.011543775965492945,
+        "share_released": 0.02459979830635953
+      },
+      {
+        "tensor": "decoder.0.weight",
+        "size": 6076,
+        "upstream_mask": 0.7608098387718201,
+        "share_eq8": 0.04973215424469818,
+        "share_released": 0.11965033939805007
+      },
+      {
+        "tensor": "decoder.0.bias",
+        "size": 124,
+        "upstream_mask": 0.5952854156494141,
+        "share_eq8": 0.01281845690486097,
+        "share_released": 0.020263232319755946
+      },
+      {
+        "tensor": "decoder.2.weight",
+        "size": 30752,
+        "upstream_mask": 0.3618369698524475,
+        "share_eq8": 0.09090908235569616,
+        "share_released": 0.050214517837731745
+      },
+      {
+        "tensor": "decoder.2.bias",
+        "size": 248,
+        "upstream_mask": 0.5448868870735168,
+        "share_eq8": 0.018529331206262455,
+        "share_released": 0.024567922470461027
+      },
+      {
+        "tensor": "decoder.4.weight",
+        "size": 92256,
+        "upstream_mask": 0.3246079683303833,
+        "share_eq8": 0.11707956025667027,
+        "share_released": 0.05256072808381819
+      },
+      {
+        "tensor": "decoder.4.bias",
+        "size": 372,
+        "upstream_mask": 0.4665856957435608,
+        "share_eq8": 0.02468633370898576,
+        "share_released": 0.024028578535950994
+      },
+      {
+        "tensor": "decoder.6.weight",
+        "size": 184884,
+        "upstream_mask": 0.358987033367157,
+        "share_eq8": 0.3979231369138097,
+        "share_released": 0.22360205669461028
+      },
+      {
+        "tensor": "decoder.6.bias",
+        "size": 497,
+        "upstream_mask": 0.7625964879989624,
+        "share_eq8": 0.08267555129955528,
+        "share_released": 0.2177608384629457
+      }
+    ]
+  }
+}

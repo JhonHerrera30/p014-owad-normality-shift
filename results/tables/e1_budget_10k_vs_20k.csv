@@ -1,0 +1,7 @@
+evaluated on,method,"mean at 10,000","mean at 20,000",mean change,"seeds higher at 20,000",seeds lower,seeds
+whole 2011 file (the notebook's evaluation),No update,0.8524216059613585,0.8524216059613585,0.0,0,0,21
+whole 2011 file (the notebook's evaluation),OWAD (as released),0.8530158369776158,0.854688654578729,0.0016728176011130626,21,0,21
+whole 2011 file (the notebook's evaluation),Retrain (notebook),0.8323287229981625,0.8551534632697023,0.02282474027153996,19,2,21
+2011 rows neither method used,No update,0.8519038762589282,0.8519038762589282,0.0,0,0,21
+2011 rows neither method used,OWAD (as released),0.8525227189861743,0.8541976431913987,0.0016749242052246265,21,0,21
+2011 rows neither method used,Retrain (notebook),0.8318872560196,0.8547436743303178,0.02285641831071794,19,2,21

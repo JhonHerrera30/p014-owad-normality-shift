@@ -1,0 +1,4 @@
+budget %,released points,within the range of Eq. 8's path,beyond its strongest point,"largest distance from the path (AUC, on 2007)",mean distance
+1,15,11,4,0.0004919144306639936,7.192292731278063e-05
+10,15,11,4,0.000540534487207707,8.030041550708118e-05
+30,15,11,4,0.0006388265774649998,0.00010050236937498967
