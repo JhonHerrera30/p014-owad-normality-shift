@@ -9,14 +9,14 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 UPSTREAM=https://github.com/dongtsi/OWAD.git
-COMMIT=b05b4f5
+COMMIT=b05b4f52f9f13e03862f5fc7233c0bfd923dd175  # full SHA, not a short prefix
 
 if [ ! -e third_party/OWAD ]; then
   mkdir -p third_party
   git clone "$UPSTREAM" third_party/OWAD
   git -C third_party/OWAD checkout --quiet "$COMMIT"
 fi
-HEAD_NOW=$(git -C third_party/OWAD rev-parse --short=7 HEAD)
+HEAD_NOW=$(git -C third_party/OWAD rev-parse HEAD)
 if [ "$HEAD_NOW" != "$COMMIT" ]; then
   echo "third_party/OWAD is at $HEAD_NOW, expected $COMMIT: run 'git -C third_party/OWAD checkout $COMMIT'" >&2
   exit 1
